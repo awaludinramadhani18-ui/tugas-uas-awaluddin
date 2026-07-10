@@ -1,0 +1,327 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body - DIUBAH MENJADI HITAM */
+body {
+    font-family: "Poppins", sans-serif;
+    background: #121212;
+    /* Warna hitam gelap */
+    color: #e0e0e0;
+    /* Warna teks diubah jadi putih keabu-abuan agar nyaman dibaca */
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #ff0000, #000000);
+    /* Gradasi hitam ke biru gelap */
+    color: #fff;
+    padding: 20px 40px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #ffffff;
+    /* Garis pembatas emas */
+}
+
+header h1 {
+    font-family: "Berkshire Swash", cursive;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ffca28;
+}
+
+/* Section */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #ffca28;
+    /* Diubah ke warna emas agar kontras dengan background hitam */
+    position: relative;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #ffca28;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Profile */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.profile-photo img {
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+    /* Shadow disesuaikan */
+    transition: transform 0.3s ease;
+}
+
+.profile-photo img:hover {
+    transform: scale(1.05);
+}
+
+.profile-photo h3 {
+    margin-top: 15px;
+    font-size: 1.5rem;
+    color: #1976d2;
+}
+
+/* Gallery & Grid Layout */
+/* Menambahkan sedikit style untuk .grid-container agar card tersusun rapi */
+.grid-container,
+.video-grid-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card,
+.card-video {
+    background: #1e1e1e;
+    /* Background card abu-abu gelap */
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    max-width: 250px;
+}
+
+.card img,
+.card-video video {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+figcaption h3 {
+    font-size: 1.1rem;
+    color: #ffca28;
+    margin-top: 10px;
+}
+
+figcaption p {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* Video */
+video {
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Buku Tamu / Form */
+form {
+    max-width: 500px;
+    margin: auto;
+    background: #1e1e1e;
+    /* Form background jadi gelap */
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #ffca28;
+    /* Diubah jadi emas agar terlihat */
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    background: #2a2a2a;
+    /* Input jadi abu-abu gelap */
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: #fff;
+    /* Teks ketikan warna putih */
+    transition: border 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #1976d2;
+    outline: none;
+}
+
+button {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+    width: 100%;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+/* Footer */
+footer {
+    background: #000000;
+    /* Footer hitam pekat */
+    color: #fff;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 1px solid #222;
+}
+
+footer a {
+    color: #ffca28;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    margin: 10px 0;
+}
+
+.social-links a {
+    margin: 0 10px;
+}
+
+/* Buku Tamu / Form */
+form {
+    max-width: 500px;
+    margin: auto;
+    background: #1e1e1e;
+    /* Form background abu-abu gelap */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #ffca28;
+    /* Warna emas agar kontras */
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    background: #2a2a2a;
+    /* Input jadi abu-abu lebih terang sedikit dari form */
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: #fff;
+    /* Teks ketikan warna putih */
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Mengubah warna teks placeholder agar tidak terlalu terang */
+input::placeholder,
+textarea::placeholder {
+    color: #777;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #ffca28;
+    /* Diubah ke emas saat diklik agar serasi dengan tema */
+    outline: none;
+    box-shadow: 0 0 8px rgba(255, 202, 40, 0.2);
+}
+
+textarea {
+    resize: vertical;
+    /* Pengguna hanya bisa menarik ukuran ke bawah */
+}
+
+button {
+    background: #ffca28;
+    /* Diubah ke warna emas agar serasi dengan tema utama */
+    color: #121212;
+    /* Teks tombol hitam agar terbaca di atas warna emas */
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s ease, transform 0.1s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #e5b523;
+    /* Warna emas yang sedikit lebih gelap saat di-hover */
+}
+
+button:active {
+    transform: scale(0.98);
+    /* Efek membal saat ditekan */
+}
